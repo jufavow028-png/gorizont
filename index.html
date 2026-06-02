@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЖК «Горизонт» — премиальный квартал в Хабаровске</title>
+  <meta name="description" content="Жилой комплекс «Горизонт» в Хабаровске — панорамные виды на Амур, потолки 2,9 м, закрытый двор без машин. Квартиры от студий до трёхкомнатных. Старт продаж." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ░░ ПРОГРЕСС СКРОЛЛА ░░ -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ░░ КУРСОР-ПОДСВЕТКА ░░ -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ░░ ЗЕРНО ПЛЁНКИ (текстура) ░░ -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ░░ НАВИГАЦИЯ ░░ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="brand" aria-label="ЖК Горизонт — на главную">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">ГОРИЗОНТ</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Основная навигация">
+        <a href="#about">О проекте</a>
+        <a href="#features">Преимущества</a>
+        <a href="#plans">Планировки</a>
+        <a href="#location">Расположение</a>
+        <a href="#progress">Ход строительства</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a href="tel:+74212000000" class="nav__phone">+7 (4212) 00‑00‑00</a>
+        <a href="#lead" class="btn btn--sm">Узнать цены</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ░░ МОБИЛЬНОЕ МЕНЮ ░░ -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav>
+      <a href="#about">О проекте</a>
+      <a href="#features">Преимущества</a>
+      <a href="#plans">Планировки</a>
+      <a href="#location">Расположение</a>
+      <a href="#progress">Ход строительства</a>
+      <a href="#lead" class="btn">Оставить заявку</a>
+    </nav>
+    <a href="tel:+74212000000" class="mobile-menu__phone">+7 (4212) 00‑00‑00</a>
+  </div>
+
+  <main>
+    <!-- ░░ ГЕРОЙ ░░ -->
+    <section class="hero" id="hero">
+      <!-- рассветный горизонт -->
+      <div class="hero__sky" aria-hidden="true">
+        <div class="hero__aurora"></div>
+        <canvas class="hero__particles" id="heroParticles"></canvas>
+        <div class="hero__rays"></div>
+        <div class="hero__sun"></div>
+        <div class="hero__glow"></div>
+        <svg class="hero__skyline" viewBox="0 0 1440 280" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <g fill="rgba(8,10,14,0.92)">
+            <rect x="40"  y="150" width="70"  height="130" />
+            <rect x="120" y="90"  width="56"  height="190" />
+            <rect x="186" y="170" width="80"  height="110" />
+            <rect x="276" y="60"  width="48"  height="220" />
+            <rect x="334" y="120" width="66"  height="160" />
+            <rect x="410" y="40"  width="40"  height="240" />
+            <rect x="460" y="160" width="90"  height="120" />
+            <rect x="560" y="100" width="52"  height="180" />
+            <rect x="622" y="20"  width="44"  height="260" />
+            <rect x="676" y="140" width="74"  height="140" />
+            <rect x="760" y="70"  width="50"  height="210" />
+            <rect x="820" y="150" width="84"  height="130" />
+            <rect x="914" y="50"  width="46"  height="230" />
+            <rect x="970" y="130" width="70"  height="150" />
+            <rect x="1050" y="90" width="58"  height="190" />
+            <rect x="1118" y="170" width="86" height="110" />
+            <rect x="1214" y="60" width="46"  height="220" />
+            <rect x="1270" y="140" width="78" height="140" />
+            <rect x="1358" y="110" width="62" height="170" />
+          </g>
+        </svg>
+        <div class="hero__river" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__content">
+        <span class="eyebrow reveal" data-reveal>
+          <span class="eyebrow__dot"></span> Хабаровск · набережная Амура
+        </span>
+
+        <h1 class="hero__title">
+          <span class="reveal" data-reveal data-delay="1">Жизнь на уровне</span>
+          <span class="reveal hero__title-accent" data-reveal data-delay="2">рассвета</span>
+        </h1>
+
+        <p class="hero__lead reveal" data-reveal data-delay="3">
+          Премиальный квартал «Горизонт» там, где Россия встречает солнце первой.
+          Панорамные виды на Амур, потолки 2,9 метра и закрытый двор без машин — на одной из лучших точек города.
+        </p>
+
+        <div class="hero__actions reveal" data-reveal data-delay="4">
+          <a href="#plans" class="btn">Смотреть планировки</a>
+          <a href="#about" class="btn btn--ghost">О проекте</a>
+        </div>
+
+        <dl class="hero__stats reveal" data-reveal data-delay="5">
+          <div class="stat">
+            <dt class="stat__num" data-count="24" data-suffix="">0</dt>
+            <dd class="stat__label">этажа панорамных видов</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__num" data-count="4.2" data-suffix=" га" data-decimals="1">0</dt>
+            <dd class="stat__label">благоустроенной территории</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__num" data-count="2.9" data-suffix=" м" data-decimals="1">0</dt>
+            <dd class="stat__label">высота потолков</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__num" data-count="3" data-prefix="">0</dt>
+            <dd class="stat__label">очереди строительства</dd>
+          </div>
+        </dl>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Прокрутить вниз">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ░░ БЕГУЩАЯ СТРОКА ░░ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Потолки 2,9 м</span><span class="marquee__dot">✦</span>
+        <span>Виды на Амур</span><span class="marquee__dot">✦</span>
+        <span>Двор без машин</span><span class="marquee__dot">✦</span>
+        <span>Подземный паркинг</span><span class="marquee__dot">✦</span>
+        <span>Своя школа и сад</span><span class="marquee__dot">✦</span>
+        <span>Остекление в пол</span><span class="marquee__dot">✦</span>
+        <span>Потолки 2,9 м</span><span class="marquee__dot">✦</span>
+        <span>Виды на Амур</span><span class="marquee__dot">✦</span>
+        <span>Двор без машин</span><span class="marquee__dot">✦</span>
+        <span>Подземный паркинг</span><span class="marquee__dot">✦</span>
+        <span>Своя школа и сад</span><span class="marquee__dot">✦</span>
+        <span>Остекление в пол</span><span class="marquee__dot">✦</span>
+      </div>
+    </div>
+
+    <!-- ░░ О ПРОЕКТЕ ░░ -->
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__text">
+          <span class="section__eyebrow reveal" data-reveal>О проекте</span>
+          <h2 class="section__title reveal" data-reveal data-delay="1">
+            Квартал, в котором <em>горизонт</em> становится частью дома
+          </h2>
+          <p class="reveal" data-reveal data-delay="2">
+            «Горизонт» — это три башни переменной этажности, объединённые приподнятым двором‑парком.
+            Архитектура построена вокруг главного актива участка — открытого вида на Амур и бесконечную линию горизонта Дальнего Востока.
+          </p>
+          <p class="reveal" data-reveal data-delay="3">
+            Мы спроектировали дом так, чтобы свет работал на жителя весь день: панорамное остекление от пола,
+            угловые окна и витражи на закатную сторону. Каждое утро здесь начинается с рассвета над рекой.
+          </p>
+
+          <ul class="about__list reveal" data-reveal data-delay="4">
+            <li><span>01</span> Монолитно‑каркасная технология, навесной вентилируемый фасад</li>
+            <li><span>02</span> Французские балконы и панорамное остекление в пол</li>
+            <li><span>03</span> Дворы‑парки без машин: транспорт — в подземном паркинге</li>
+            <li><span>04</span> Полностью готовая отделка white box и «под ключ» на выбор</li>
+          </ul>
+        </div>
+
+        <aside class="about__card reveal" data-reveal data-delay="2">
+          <div class="about__card-glow" aria-hidden="true"></div>
+          <p class="about__card-kicker">Старт продаж</p>
+          <p class="about__card-price">от 4,9 млн ₽</p>
+          <p class="about__card-note">Студии, 1‑, 2‑ и 3‑комнатные квартиры. Ипотека от&nbsp;партнёров банков, рассрочка от&nbsp;застройщика.</p>
+          <a href="#lead" class="btn btn--full">Получить прайс‑лист</a>
+          <p class="about__card-fine">Проектная декларация на наш.дом.рф · 214‑ФЗ · эскроу‑счета</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ░░ ПРЕИМУЩЕСТВА ░░ -->
+    <section class="features section section--light" id="features">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow reveal" data-reveal>Преимущества</span>
+          <h2 class="section__title reveal" data-reveal data-delay="1">
+            Восемь причин выбрать «Горизонт»
+          </h2>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature reveal" data-reveal>
+            <span class="feature__icon" aria-hidden="true">▲</span>
+            <h3>Виды на Амур</h3>
+            <p>Квартиры с 9‑го этажа открывают панораму реки и заречных далей без застройки на первой линии.</p>
+          </article>
+          <article class="feature reveal" data-reveal data-delay="1">
+            <span class="feature__icon" aria-hidden="true">◇</span>
+            <h3>Двор без машин</h3>
+            <p>Приподнятый двор‑парк с прогулочными аллеями, тихими зонами и амфитеатром у воды.</p>
+          </article>
+          <article class="feature reveal" data-reveal data-delay="2">
+            <span class="feature__icon" aria-hidden="true">⬡</span>
+            <h3>Подземный паркинг</h3>
+            <p>Тёплый паркинг с лифтом до этажа, зарядки для электромобилей и кладовые‑келлеры.</p>
+          </article>
+          <article class="feature reveal" data-reveal data-delay="3">
+            <span class="feature__icon" aria-hidden="true">❋</span>
+            <h3>Своя школа и сад</h3>
+            <p>В составе квартала — детский сад и начальная школа в пешей доступности от подъезда.</p>
+          </article>
+          <article class="feature reveal" data-reveal>
+            <span class="feature__icon" aria-hidden="true">◐</span>
+            <h3>Свет весь день</h3>
+            <p>Остекление в пол, угловые окна и продуманная инсоляция для каждой квартиры.</p>
+          </article>
+          <article class="feature reveal" data-reveal data-delay="1">
+            <span class="feature__icon" aria-hidden="true">⌂</span>
+            <h3>Лобби как в отеле</h3>
+            <p>Двусветные входные группы, колясочные, велохранилища и зоны ожидания с дизайнерским светом.</p>
+          </article>
+          <article class="feature reveal" data-reveal data-delay="2">
+            <span class="feature__icon" aria-hidden="true">⊞</span>
+            <h3>Умный дом</h3>
+            <p>Видеодомофон в приложении, бесключевой доступ, единый сервис заявок и оплаты.</p>
+          </article>
+          <article class="feature reveal" data-reveal data-delay="3">
+            <span class="feature__icon" aria-hidden="true">✦</span>
+            <h3>Центр в 12 минут</h3>
+            <p>Близко к набережной, парку «Динамо» и Комсомольской площади. Удобные выезды по городу.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ ПЛАНИРОВКИ ░░ -->
+    <section class="plans section" id="plans">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow reveal" data-reveal>Планировки</span>
+          <h2 class="section__title reveal" data-reveal data-delay="1">Выберите свой формат</h2>
+          <p class="section__sub reveal" data-reveal data-delay="2">
+            От компактных студий для старта до семейных трёхкомнатных квартир с двумя санузлами.
+          </p>
+        </div>
+
+        <div class="plans__tabs reveal" data-reveal role="tablist" aria-label="Типы квартир">
+          <button class="plans__tab is-active" data-filter="all">Все</button>
+          <button class="plans__tab" data-filter="studio">Студии</button>
+          <button class="plans__tab" data-filter="one">1‑комнатные</button>
+          <button class="plans__tab" data-filter="two">2‑комнатные</button>
+          <button class="plans__tab" data-filter="three">3‑комнатные</button>
+        </div>
+
+        <div class="plans__grid" id="plansGrid">
+          <!-- студия -->
+          <article class="plan reveal" data-type="studio" data-reveal>
+            <div class="plan__media" aria-hidden="true">
+              <svg viewBox="0 0 200 160"><rect class="pl-room" x="20" y="20" width="160" height="120"/><line class="pl-wall" x1="120" y1="20" x2="120" y2="80"/><rect class="pl-fix" x="125" y="25" width="50" height="50"/><circle class="pl-fix" cx="50" cy="115" r="14"/></svg>
+            </div>
+            <div class="plan__body">
+              <div class="plan__top">
+                <h3>Студия</h3>
+                <span class="plan__badge">от 28 м²</span>
+              </div>
+              <p class="plan__price">от 4,9 млн ₽</p>
+              <p class="plan__meta">Кухня‑гостиная · гардеробная · лоджия</p>
+              <a href="#lead" class="plan__link">Подобрать квартиру →</a>
+            </div>
+          </article>
+
+          <!-- 1-комн -->
+          <article class="plan reveal" data-type="one" data-reveal data-delay="1">
+            <div class="plan__media" aria-hidden="true">
+              <svg viewBox="0 0 200 160"><rect class="pl-room" x="20" y="20" width="160" height="120"/><line class="pl-wall" x1="110" y1="20" x2="110" y2="140"/><line class="pl-wall" x1="110" y1="80" x2="180" y2="80"/><rect class="pl-fix" x="30" y="30" width="40" height="36"/><circle class="pl-fix" cx="150" cy="50" r="12"/></svg>
+            </div>
+            <div class="plan__body">
+              <div class="plan__top">
+                <h3>1‑комнатная</h3>
+                <span class="plan__badge">от 38 м²</span>
+              </div>
+              <p class="plan__price">от 6,3 млн ₽</p>
+              <p class="plan__meta">Спальня · кухня‑гостиная · с/у · лоджия</p>
+              <a href="#lead" class="plan__link">Подобрать квартиру →</a>
+            </div>
+          </article>
+
+          <!-- 2-комн -->
+          <article class="plan reveal" data-type="two" data-reveal data-delay="2">
+            <div class="plan__media" aria-hidden="true">
+              <svg viewBox="0 0 200 160"><rect class="pl-room" x="20" y="20" width="160" height="120"/><line class="pl-wall" x1="100" y1="20" x2="100" y2="140"/><line class="pl-wall" x1="100" y1="80" x2="180" y2="80"/><line class="pl-wall" x1="20" y1="90" x2="100" y2="90"/><circle class="pl-fix" cx="140" cy="50" r="12"/></svg>
+            </div>
+            <div class="plan__body">
+              <div class="plan__top">
+                <h3>2‑комнатная</h3>
+                <span class="plan__badge">от 56 м²</span>
+              </div>
+              <p class="plan__price">от 8,7 млн ₽</p>
+              <p class="plan__meta">2 спальни · кухня‑гостиная · 2 лоджии</p>
+              <a href="#lead" class="plan__link">Подобрать квартиру →</a>
+            </div>
+          </article>
+
+          <!-- 3-комн -->
+          <article class="plan reveal" data-type="three" data-reveal data-delay="3">
+            <div class="plan__media" aria-hidden="true">
+              <svg viewBox="0 0 200 160"><rect class="pl-room" x="20" y="20" width="160" height="120"/><line class="pl-wall" x1="90" y1="20" x2="90" y2="140"/><line class="pl-wall" x1="140" y1="20" x2="140" y2="140"/><line class="pl-wall" x1="90" y1="80" x2="140" y2="80"/><circle class="pl-fix" cx="55" cy="55" r="12"/></svg>
+            </div>
+            <div class="plan__body">
+              <div class="plan__top">
+                <h3>3‑комнатная</h3>
+                <span class="plan__badge">от 78 м²</span>
+              </div>
+              <p class="plan__price">от 11,9 млн ₽</p>
+              <p class="plan__meta">3 спальни · 2 с/у · кухня‑гостиная · мастер‑спальня</p>
+              <a href="#lead" class="plan__link">Подобрать квартиру →</a>
+            </div>
+          </article>
+
+          <!-- евро-формат -->
+          <article class="plan reveal" data-type="one" data-reveal>
+            <div class="plan__media" aria-hidden="true">
+              <svg viewBox="0 0 200 160"><rect class="pl-room" x="20" y="20" width="160" height="120"/><line class="pl-wall" x1="130" y1="20" x2="130" y2="140"/><rect class="pl-fix" x="135" y="30" width="40" height="30"/><circle class="pl-fix" cx="70" cy="60" r="14"/></svg>
+            </div>
+            <div class="plan__body">
+              <div class="plan__top">
+                <h3>Евро‑1</h3>
+                <span class="plan__badge">от 34 м²</span>
+              </div>
+              <p class="plan__price">от 5,6 млн ₽</p>
+              <p class="plan__meta">Спальня + просторная кухня‑гостиная</p>
+              <a href="#lead" class="plan__link">Подобрать квартиру →</a>
+            </div>
+          </article>
+
+          <!-- 2-комн видовая -->
+          <article class="plan reveal" data-type="two" data-reveal data-delay="1">
+            <div class="plan__media" aria-hidden="true">
+              <svg viewBox="0 0 200 160"><rect class="pl-room" x="20" y="20" width="160" height="120"/><line class="pl-wall" x1="95" y1="20" x2="95" y2="140"/><line class="pl-wall" x1="95" y1="70" x2="180" y2="70"/><circle class="pl-fix" cx="135" cy="45" r="12"/><rect class="pl-fix" x="30" y="100" width="50" height="30"/></svg>
+            </div>
+            <div class="plan__body">
+              <div class="plan__top">
+                <h3>Евро‑3 видовая</h3>
+                <span class="plan__badge">от 64 м²</span>
+              </div>
+              <p class="plan__price">от 9,8 млн ₽</p>
+              <p class="plan__meta">Угловые окна · вид на Амур · мастер‑спальня</p>
+              <a href="#lead" class="plan__link">Подобрать квартиру →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ РАСПОЛОЖЕНИЕ ░░ -->
+    <section class="location section section--dark" id="location">
+      <div class="container location__grid">
+        <div class="location__text">
+          <span class="section__eyebrow reveal" data-reveal>Расположение</span>
+          <h2 class="section__title reveal" data-reveal data-delay="1">
+            Первая линия Амура,<br>сердце города рядом
+          </h2>
+          <p class="reveal" data-reveal data-delay="2">
+            «Горизонт» строится в одном из самых видовых районов Хабаровска — у набережной,
+            с быстрым выездом к центру и ключевым магистралям города.
+          </p>
+
+          <ul class="location__list">
+            <li class="reveal" data-reveal data-delay="2"><span>5 мин</span> Набережная Амура и парк</li>
+            <li class="reveal" data-reveal data-delay="3"><span>12 мин</span> Комсомольская площадь, центр</li>
+            <li class="reveal" data-reveal data-delay="3"><span>10 мин</span> Парк «Динамо», стадион</li>
+            <li class="reveal" data-reveal data-delay="4"><span>15 мин</span> Аэропорт и ж/д вокзал</li>
+            <li class="reveal" data-reveal data-delay="4"><span>рядом</span> Школы, поликлиника, ТЦ</li>
+          </ul>
+        </div>
+
+        <div class="location__map reveal" data-reveal data-delay="2" aria-hidden="true">
+          <div class="map__grid"></div>
+          <div class="map__river"></div>
+          <span class="map__pin">
+            <span class="map__pin-dot"></span>
+            <span class="map__pin-label">ЖК «Горизонт»</span>
+          </span>
+          <span class="map__tag map__tag--1">Набережная</span>
+          <span class="map__tag map__tag--2">Центр</span>
+          <span class="map__tag map__tag--3">Парк «Динамо»</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ ХОД СТРОИТЕЛЬСТВА ░░ -->
+    <section class="progress section" id="progress">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow reveal" data-reveal>Ход строительства</span>
+          <h2 class="section__title reveal" data-reveal data-delay="1">Строим открыто, очередь за очередью</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline__item reveal" data-reveal>
+            <div class="timeline__bar"><span style="--p:100%"></span></div>
+            <div class="timeline__info">
+              <h3>I очередь · Башня «Восток»</h3>
+              <p class="timeline__status timeline__status--done">Сдан · IV квартал 2025</p>
+              <p>Дом заселён, благоустройство двора завершено.</p>
+            </div>
+          </div>
+          <div class="timeline__item reveal" data-reveal data-delay="1">
+            <div class="timeline__bar"><span style="--p:62%"></span></div>
+            <div class="timeline__info">
+              <h3>II очередь · Башня «Заря»</h3>
+              <p class="timeline__status timeline__status--now">Идёт монтаж · готовность 62%</p>
+              <p>Возведено 17 из 24 этажей, стартовало остекление фасада.</p>
+            </div>
+          </div>
+          <div class="timeline__item reveal" data-reveal data-delay="2">
+            <div class="timeline__bar"><span style="--p:18%"></span></div>
+            <div class="timeline__info">
+              <h3>III очередь · Башня «Горизонт»</h3>
+              <p class="timeline__status timeline__status--soon">Котлован · сдача в 2027</p>
+              <p>Видовая башня квартала, лучшие ракурсы на Амур. Старт продаж по минимальной цене.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ ЗАЯВКА ░░ -->
+    <section class="lead section" id="lead">
+      <div class="lead__glow" aria-hidden="true"></div>
+      <div class="container lead__grid">
+        <div class="lead__text">
+          <span class="section__eyebrow reveal" data-reveal>Заявка</span>
+          <h2 class="section__title reveal" data-reveal data-delay="1">
+            Узнайте цены и забронируйте лучший вид
+          </h2>
+          <p class="reveal" data-reveal data-delay="2">
+            Оставьте контакты — менеджер пришлёт актуальный прайс, подборку планировок
+            и рассчитает ипотеку под ваш бюджет. Без навязчивых звонков.
+          </p>
+          <ul class="lead__perks reveal" data-reveal data-delay="3">
+            <li>Подбор квартиры под задачу</li>
+            <li>Расчёт ипотеки и рассрочки</li>
+            <li>Бронь цены на 3 дня</li>
+          </ul>
+        </div>
+
+        <form class="lead__form reveal" data-reveal data-delay="2" id="leadForm" novalidate>
+          <div class="field">
+            <label for="name">Как к вам обращаться</label>
+            <input type="text" id="name" name="name" placeholder="Имя" required />
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___‑__‑__" required />
+          </div>
+          <div class="field">
+            <label for="type">Интересует</label>
+            <select id="type" name="type">
+              <option value="Студия">Студия</option>
+              <option value="1-комнатная">1‑комнатная</option>
+              <option value="2-комнатная">2‑комнатная</option>
+              <option value="3-комнатная">3‑комнатная</option>
+              <option value="Ещё не решил">Ещё не решил</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn--full">Получить подборку</button>
+          <p class="lead__consent">
+            Нажимая кнопку, вы соглашаетесь с
+            <a href="#">политикой обработки персональных данных</a>.
+          </p>
+          <p class="lead__success" id="leadSuccess" hidden>
+            Спасибо! Заявка принята — менеджер свяжется с вами в ближайшее время.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ░░ ПОДВАЛ ░░ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#hero" class="brand">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__name">ГОРИЗОНТ</span>
+        </a>
+        <p>Жилой комплекс комфорт+ класса<br>в Хабаровске. Там, где начинается рассвет.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Разделы</h4>
+        <a href="#about">О проекте</a>
+        <a href="#features">Преимущества</a>
+        <a href="#plans">Планировки</a>
+        <a href="#location">Расположение</a>
+        <a href="#progress">Ход строительства</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Офис продаж</h4>
+        <p>г. Хабаровск,<br>ул. Тихоокеанская, 215</p>
+        <p>Ежедневно 9:00–20:00</p>
+        <a href="tel:+74212000000" class="footer__phone">+7 (4212) 00‑00‑00</a>
+      </div>
+
+      <div class="footer__col footer__legal">
+        <h4>Документы</h4>
+        <a href="#">Проектная декларация</a>
+        <a href="#">Разрешение на строительство</a>
+        <a href="#">Политика конфиденциальности</a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 Специализированный застройщик «Девелопмент Горизонт». Продажа по 214‑ФЗ через эскроу‑счета.</p>
+      <p class="footer__disclaimer">
+        Не является публичной офертой. Изображения, планировки и характеристики носят информационный характер.
+        Цены указаны на дату публикации и могут меняться. Подробности — в офисе продаж.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
